@@ -1,0 +1,11 @@
+Створюємо індекс arxiv-papers...
+{'dimension': 768,
+ 'host': 'arxiv-papers-233vxge.svc.aped-4627-b74a.pinecone.io',
+ 'metric': 'cosine',
+ 'name': 'arxiv-papers',
+ 'spec': {'serverless': {'cloud': 'aws', 'region': 'us-east-1'}},
+ 'status': {'ready': True, 'state': 'Ready'}}
+
+
+Векторів в індексі: 10000
+Розмірність: 768

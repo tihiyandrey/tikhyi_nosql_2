@@ -1,0 +1,9 @@
+Модель: allenai/specter2_base
+Приклад входу: A binary model for the UV-upturn of elliptical galaxies (MNRAS version) [SEP] The discovery of a flux excess in the far-ultraviolet (UV) spectrum of e...
+
+
+Оброблено текстів: 10000
+Розмірність ембеддингів: 768
+Норма першого ембеддингу: 1.000000
+Норми всіх ембеддингів: min=1.000000, max=1.000000
+Збережено в embeddings/embeddings.npy: shape=(10000, 768), dtype=float32

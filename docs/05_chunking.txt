@@ -1,0 +1,148 @@
+Обрано 30 найдовших анотацій: 297–367 слів (медіана по датасету — 161)
+Токенів specter2 (title [SEP] abstract): min=348, max=521; > 512 токенів: 1 статей
+
+Статистика чанків:
+  fixed    : 211 чанків, слів min/avg/max = 27/56.4/60, обрізаних у кінці: 175, починаються з середини речення: 160
+  semantic : 152 чанків, слів min/avg/max = 10/60.4/84, обрізаних у кінці: 2, починаються з середини речення: 1
+
+Приклад розбиття: «Artificial Intelligence helps making Quality Assurance processes leaner» (367 слів)
+
+  [fixed]
+   #0 (60 сл.): Lean processes focus on doing only necessery things in an efficient way. Artificial intell ... ction of regression tests. The proposed lean testing process
+   #1 (60 сл.): scope is the semi-automation of the selection of regression tests. The proposed lean testi ... ring the release tests. The regression tests are the part of
+   #2 (60 сл.): are execute regression tests during the release tests. The regression tests are the part o ... ual tests are expensive and time intensive [1], which is why
+   #3 (60 сл.): and therefore executed manually. Manual tests are expensive and time intensive [1], which  ... f regression tests. The source code file level is a frequent
+   #4 (60 сл.): identify the right set of regression tests. The source code file level is a frequent entry ...  tests can be skipped, a relevance ranking of the tests in a
+   #5 (60 сл.): To decide which tests can be skipped, a relevance ranking of the tests in a regression tes ... ed by experts. The task can be time-consuming in case of big
+   #6 (60 сл.): the test manager supported by experts. The task can be time-consuming in case of big (ofte ... box regression test case prioritization. Any regression test
+   #7 (52 сл.): the presented ML based approach for black box regression test case prioritization. Any reg ... tems which are connected by interfaces have to be considered
+
+  [semantic]
+   #0 (55 сл.): Lean processes focus on doing only necessery things in an efficient way. Artificial intell ... is the semi-automation of the selection of regression tests.
+   #1 (67 сл.): The proposed lean testing process uses Machine Learning as a supporting machine, while kee ... lity from past releases still works fine in the new release.
+   #2 (79 сл.): In many projects, a significant part of these regression tests are not automated and there ... level is a frequent entry point for this identification [2].
+   #3 (75 сл.): Advanced approaches combine different file level methods [3]. To handle black-box tests, m ... decision is a task of the test manager supported by experts.
+   #4 (76 сл.): The task can be time-consuming in case of big (often a 4-to 5-digit number) regression tes ... code based on refactoring or implementation of new features.
+   #5 (15 сл.): But also changes on externals systems which are connected by interfaces have to be conside ... tems which are connected by interfaces have to be considered
+
+Вплив overlap (chunk = 60 слів, ті ж 30 статей):
+  overlap= 0: 170 чанків, слів в індексі  9180 (1.00× від оригіналу)
+  overlap=10: 188 чанків, слів в індексі 10760 (1.17× від оригіналу)
+  overlap=15: 211 чанків, слів в індексі 11895 (1.30× від оригіналу)
+  overlap=20: 230 чанків, слів в індексі 13180 (1.44× від оригіналу)
+  overlap=30: 291 чанків, слів в індексі 17010 (1.85× від оригіналу)
+  overlap=40: 413 чанків, слів в індексі 24500 (2.67× від оригіналу)
+Створюємо індекс arxiv-chunks-fixed...
+
+arxiv-chunks-fixed: 211 векторів
+Створюємо індекс arxiv-chunks-semantic...
+
+arxiv-chunks-semantic: 152 векторів
+
+
+Запит: "using machine learning to reduce software testing effort"
+
+--- fixed ---
+1. [0.9509] Artificial Intelligence helps making Quality Assurance processes leane (чанк #1)
+   scope is the semi-automation of the selection of regression tests. The proposed lean testing process uses Machine Learning as a supporting machine, while keeping the human test manager in charge of...
+2. [0.9305] Artificial Intelligence helps making Quality Assurance processes leane (чанк #5)
+   To decide which tests can be skipped, a relevance ranking of the tests in a regression test suite is needed. Based on the relevance a test is in or out of the regression test set for a specific...
+3. [0.9304] Artificial Intelligence helps making Quality Assurance processes leane (чанк #3)
+   and therefore executed manually. Manual tests are expensive and time intensive [1], which is why often only a relevant subset of all possible regression tests are executed in order to safe time and...
+4. [0.9288] Artificial Intelligence helps making Quality Assurance processes leane (чанк #0)
+   Lean processes focus on doing only necessery things in an efficient way. Artificial intelligence and Machine Learning offer new opportunities to optimizing processes. The presented approach...
+5. [0.9219] Artificial Intelligence helps making Quality Assurance processes leane (чанк #2)
+   are execute regression tests during the release tests. The regression tests are the part of the release test to ensure that functionality from past releases still works fine in the new release. In...
+
+--- semantic ---
+1. [0.9619] Artificial Intelligence helps making Quality Assurance processes leane (чанк #1)
+   The proposed lean testing process uses Machine Learning as a supporting machine, while keeping the human test manager in charge of the adequate test case selection. 1 Introduction Many established...
+2. [0.9288] Artificial Intelligence helps making Quality Assurance processes leane (чанк #4)
+   The task can be time-consuming in case of big (often a 4-to 5-digit number) regression test suites because the selection is specific to each release. Trends are going to continuous prioritization...
+3. [0.9283] Artificial Intelligence helps making Quality Assurance processes leane (чанк #2)
+   In many projects, a significant part of these regression tests are not automated and therefore executed manually. Manual tests are expensive and time intensive [1], which is why often only a...
+4. [0.9241] Artificial Intelligence helps making Quality Assurance processes leane (чанк #0)
+   Lean processes focus on doing only necessery things in an efficient way. Artificial intelligence and Machine Learning offer new opportunities to optimizing processes. The presented approach...
+5. [0.9037] Artificial Intelligence helps making Quality Assurance processes leane (чанк #3)
+   Advanced approaches combine different file level methods [3]. To handle black-box tests, methods like [4] or [5] can be used for test case prioritiza-tion. To decide which tests can be skipped, a...
+
+
+Запит: "vibrations of magnetized neutron stars"
+
+--- fixed ---
+1. [0.8968] Magneto-elastic oscillations of neutron stars with dipolar magnetic fi (чанк #0)
+   By means of two dimensional, general-relativistic, magneto-hydrodynamical simulations we investigate the oscillations of magnetized neutron star models (magnetars) including the description of an...
+2. [0.8933] Magneto-elastic oscillations of neutron stars with dipolar magnetic fi (чанк #2)
+   to the core of the neutron star and the crustal shear modes are damped very efficiently; and (c) a strong field regime B>10^15 G, where magneto-elastic oscillations reach the surface and approach...
+3. [0.8834] Magneto-elastic oscillations of neutron stars with dipolar magnetic fi (чанк #6)
+   magnetars. The discrepancy may be resolved in models including a more complicated magnetic field structure or with models taking superfluidity of the neutrons and superconductivity of the protons...
+4. [0.8790] Magneto-elastic oscillations of neutron stars with dipolar magnetic fi (чанк #3)
+   the core of the neutron star, we find qualitatively similar QPOs as in the absence of a crust. The lower QPOs associated with the closed field lines of the dipolar magnetic field configuration are...
+5. [0.8773] A nested polyhedra model of turbulence (чанк #6)
+   considered with a much lower number of degrees of freedom. Incidentally, by assuming isotropy and a certain relation between the phases, the model can be used to systematically derive three...
+
+--- semantic ---
+1. [0.9018] Magneto-elastic oscillations of neutron stars with dipolar magnetic fi (чанк #0)
+   By means of two dimensional, general-relativistic, magneto-hydrodynamical simulations we investigate the oscillations of magnetized neutron star models (magnetars) including the description of an...
+2. [0.8868] Magneto-elastic oscillations of neutron stars with dipolar magnetic fi (чанк #1)
+   We confirm the existence of three different regimes: (a) a weak magnetic field regime B<5 x 10^13 G, where crustal shear modes dominate the evolution; (b) a regime of intermediate magnetic fields 5...
+3. [0.8809] Magneto-elastic oscillations of neutron stars with dipolar magnetic fi (чанк #2)
+   When the Alfv\'en QPOs are confined to the core of the neutron star, we find qualitatively similar QPOs as in the absence of a crust. The lower QPOs associated with the closed field lines of the...
+4. [0.8658] Magneto-elastic oscillations of neutron stars with dipolar magnetic fi (чанк #4)
+   The discrepancy may be resolved in models including a more complicated magnetic field structure or with models taking superfluidity of the neutrons and superconductivity of the protons in the core...
+5. [0.8625] A nested polyhedra model of turbulence (чанк #4)
+   Since the scaling is logarithmic, and the number of nodes for each scale is constant, a very large inertial range can be considered with a much lower number of degrees of freedom. Incidentally, by...
+
+
+Запит: "direct imaging of a companion around a young star"
+
+--- fixed ---
+1. [0.9309] Disk Evolution Study Through Imaging of Nearby Young Stars (DESTINYS): (чанк #1)
+   companions or even planets in formation embedded in the disk can be revealed. In this study we present the first result of the DESTINYS survey (Disk Evolution Study Through Imaging of Nearby Young...
+2. [0.9178] Disk Evolution Study Through Imaging of Nearby Young Stars (DESTINYS): (чанк #3)
+   which is still strongly accreting. We use SPHERE/IRDIS in H-band polarimetric imaging mode to obtain high contrast images of the ET Cha system to search for scattered light from the circumstellar...
+3. [0.9146] Disk Evolution Study Through Imaging of Nearby Young Stars (DESTINYS): (чанк #0)
+   To understand the formation of planetary systems, one needs to understand the initial conditions of planet formation, i.e. the young gas-rich planet forming disks. Spatially resolved high-contrast...
+4. [0.9121] Disk Evolution Study Through Imaging of Nearby Young Stars (DESTINYS): (чанк #2)
+   evolution in scattered light, mainly focusing on a sample of low-mass stars (<1$M_\odot$) in nearby (~200 pc) star-forming regions. In this particular study we present the observations of the ET...
+5. [0.9043] Disk Evolution Study Through Imaging of Nearby Young Stars (DESTINYS): (чанк #4)
+   intensity archival data taken in 2003. We report here the discovery of a low-mass (sub)stellar companion with SPHERE/IRDIS to ET Cha. We are estimating the mass of this new companion based on...
+
+--- semantic ---
+1. [0.9220] Disk Evolution Study Through Imaging of Nearby Young Stars (DESTINYS): (чанк #0)
+   To understand the formation of planetary systems, one needs to understand the initial conditions of planet formation, i.e. the young gas-rich planet forming disks. Spatially resolved high-contrast...
+2. [0.9204] Disk Evolution Study Through Imaging of Nearby Young Stars (DESTINYS): (чанк #2)
+   We use SPHERE/IRDIS in H-band polarimetric imaging mode to obtain high contrast images of the ET Cha system to search for scattered light from the circumstellar disk as well as thermal emission...
+3. [0.9155] Disk Evolution Study Through Imaging of Nearby Young Stars (DESTINYS): (чанк #4)
+   The small separation of the binary pair indicates that the disk around the primary component is likely clearing from the outside in, explaining the high accretion rate of the system.
+4. [0.8995] Disk Evolution Study Through Imaging of Nearby Young Stars (DESTINYS): (чанк #1)
+   DESTINYS is an ESO/SPHERE large program that aims at studying disk evolution in scattered light, mainly focusing on a sample of low-mass stars (<1$M_\odot$) in nearby (~200 pc) star-forming...
+5. [0.8942] Disk Evolution Study Through Imaging of Nearby Young Stars (DESTINYS): (чанк #3)
+   Depending on the system age it is a 5 Myr, 50 $M_{Jup}$ brown dwarf or an 8 Myr, 0.10 $M_\odot$ M-type pre-main-sequence star. We explore possible orbital solutions and discuss the recent dynamic...
+
+
+Запит: "shortest path algorithms on geometric graphs"
+
+--- fixed ---
+1. [0.9274] Spanners for Directed Transmission Graphs (чанк #4)
+   we show how to use our spanner to find a BFS tree in $G$ from any given start vertex in $O(n \log n)$ time (in addition to the time it takes to build the spanner). Second, we show how to use our...
+2. [0.9181] Spanners for Directed Transmission Graphs (чанк #2)
+   P$, we have $d_H(p, q) \leq t d_G(p, q)$, where $d_H$ and $d_G$ denote the shortest path distance in $H$ and $G$, respectively (with Euclidean edge lengths). We show how to compute a $t$-spanner...
+3. [0.9118] Sublinear Average-Case Shortest Paths in Weighted Unit-Disk Graphs (чанк #3)
+   words, the work done by the algorithm is in expectation proportional to the number of vertices and not the number of edges. In this paper, we break this natural barrier and show even stronger...
+4. [0.9090] Spanners for Directed Transmission Graphs (чанк #5)
+   a reachability oracle to answer geometric reachability queries. In a geometric reachability query we ask whether a vertex $p$ in $G$ can "reach" a target $q$ which is an arbitrary point in the...
+5. [0.9073] Spanners for Directed Transmission Graphs (чанк #6)
+   a standard reachability query). Our spanner allows the reachability oracle to answer geometric reachability queries with an additive overhead of $O(\log n\log \Psi)$ to the query time and $O(n \log...
+
+--- semantic ---
+1. [0.9286] Spanners for Directed Transmission Graphs (чанк #3)
+   First, we show how to use our spanner to find a BFS tree in $G$ from any given start vertex in $O(n \log n)$ time (in addition to the time it takes to build the spanner). Second, we show how to use...
+2. [0.9156] Spanners for Directed Transmission Graphs (чанк #4)
+   In a geometric reachability query we ask whether a vertex $p$ in $G$ can "reach" a target $q$ which is an arbitrary point in the plane (rather than restricted to be another vertex $q$ of $G$ in a...
+3. [0.9137] Spanners for Directed Transmission Graphs (чанк #1)
+   A $t$-spanner for $G$ is a subgraph $H \subseteq G$ with vertex set $P$ so that for any two vertices $p,q \in P$, we have $d_H(p, q) \leq t d_G(p, q)$, where $d_H$ and $d_G$ denote the shortest...
+4. [0.9112] Sublinear Average-Case Shortest Paths in Weighted Unit-Disk Graphs (чанк #2)
+   Specifically, if the $n$ corresponding points of a weighted unit-disk graph $G$ are picked from a unit square uniformly at random, and the connectivity radius is $r\in (0,1)$, $A^*$ finds a...
+5. [0.9110] Sublinear Average-Case Shortest Paths in Weighted Unit-Disk Graphs (чанк #0)
+   We consider the problem of computing shortest paths in weighted unit-disk graphs in constant dimension $d$. Although the single-source and all-pairs variants of this problem are well-studied in the...

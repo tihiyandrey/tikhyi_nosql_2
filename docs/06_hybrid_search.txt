@@ -1,0 +1,121 @@
+BM25-індекс: 10000 документів
+
+
+[точний термін] "BERT fine-tuning"
+
+--- BM25 ---
+1. [ 14.55] Why Can You Lay Off Heads? Investigating How BERT Heads Transfer (cs.CL, 2021)
+2. [  9.98] Dynamic Self-Distillation via Previous Mini-batches for Fine-tuning Small L (cs.CL, 2024)
+3. [  9.67] AMBERT: A Pre-trained Language Model with Multi-Grained Tokenization (cs.CL, 2020)
+4. [  9.55] Intent Recognition and Out-of-Scope Detection using LLMs in Multi-party Con (cs.CL, 2025)
+5. [  9.41] Large-Scale Differentially Private BERT (cs.LG, 2021)
+
+--- Векторний (Pinecone) ---
+1. [0.9344] Fog of Love: Engineering Virtuous Agent Behavior with Affinity-based Reinfo (cs.AI, 2026)
+2. [0.9324] On Lottery Tickets and Minimal Task Representations in Deep Reinforcement L (cs.LG, 2021)
+3. [0.9319] Reinforcement Learning: From Algorithms To Foundation Models (cs.AI, 2026)
+4. [0.9309] Analyzing Reinforcement Learning Benchmarks with Random Weight Guessing (cs.LG, 2020)
+5. [0.9308] Extending Myerson's Optimal Auctions to Correlated Bidders via Neural Netwo (cs.GT, 2026)
+
+--- Гібридний RRF (k=60) ---
+1. [0.01639] Why Can You Lay Off Heads? Investigating How BERT Heads Transfer (cs.CL, 2021)  ← BM25 #1, vec #—
+2. [0.01639] Fog of Love: Engineering Virtuous Agent Behavior with Affinity-based Reinfo (cs.AI, 2026)  ← BM25 #—, vec #1
+3. [0.01613] Dynamic Self-Distillation via Previous Mini-batches for Fine-tuning Small L (cs.CL, 2024)  ← BM25 #2, vec #—
+4. [0.01613] On Lottery Tickets and Minimal Task Representations in Deep Reinforcement L (cs.LG, 2021)  ← BM25 #—, vec #2
+5. [0.01587] AMBERT: A Pre-trained Language Model with Multi-Grained Tokenization (cs.CL, 2020)  ← BM25 #3, vec #—
+
+У топ-5 RRF, але не в топ-5 жодного з методів: немає
+
+--- RRF k=1 (для порівняння) ---
+1. [0.5000] Why Can You Lay Off Heads? Investigating How BERT Heads Transfer (cs.CL, 2021)  ← BM25 #1, vec #—
+2. [0.5000] Fog of Love: Engineering Virtuous Agent Behavior with Affinity-based Reinfo (cs.AI, 2026)  ← BM25 #—, vec #1
+3. [0.3333] Dynamic Self-Distillation via Previous Mini-batches for Fine-tuning Small L (cs.CL, 2024)  ← BM25 #2, vec #—
+4. [0.3333] On Lottery Tickets and Minimal Task Representations in Deep Reinforcement L (cs.LG, 2021)  ← BM25 #—, vec #2
+5. [0.2500] AMBERT: A Pre-trained Language Model with Multi-Grained Tokenization (cs.CL, 2020)  ← BM25 #3, vec #—
+Топ-5 при k=60 і k=1 однаковий: True
+
+
+[ім'я автора] "Yann LeCun convolutional networks"
+
+--- BM25 ---
+1. [ 18.89] Video Representation Learning with Joint-Embedding Predictive Architectures (cs.CV, 2024)
+2. [ 11.24] Convolutional Residual Memory Networks (cs.CV, 2016)
+3. [ 10.87] On Filter Size in Graph Convolutional Networks (cs.LG, 2018)
+4. [ 10.63] XNOR-Net: ImageNet Classification Using Binary Convolutional Neural Network (cs.CV, 2016)
+5. [ 10.26] Le Cam meets LeCun: Deficiency and Generic Feature Learning (stat.ML, 2014)
+
+--- Векторний (Pinecone) ---
+1. [0.9533] A Selective Overview of Deep Learning (stat.ML, 2019)
+2. [0.9384] How Can Deep Neural Networks Fail Even With Global Optima? (cs.LG, 2024)
+3. [0.9365] Regularized Binary Network Training (cs.LG, 2018)
+4. [0.9360] Truncating Wide Networks using Binary Tree Architectures (cs.CV, 2017)
+5. [0.9356] Squeeze aggregated excitation network (cs.CV, 2023)
+
+--- Гібридний RRF (k=60) ---
+1. [0.03033] XNOR-Net: ImageNet Classification Using Binary Convolutional Neural Network (cs.CV, 2016)  ← BM25 #4, vec #8
+2. [0.02899] EffNet: An Efficient Structure for Convolutional Neural Networks (cs.CV, 2018)  ← BM25 #8, vec #10
+3. [0.01639] Video Representation Learning with Joint-Embedding Predictive Architectures (cs.CV, 2024)  ← BM25 #1, vec #—
+4. [0.01639] A Selective Overview of Deep Learning (stat.ML, 2019)  ← BM25 #—, vec #1
+5. [0.01613] Convolutional Residual Memory Networks (cs.CV, 2016)  ← BM25 #2, vec #—
+
+У топ-5 RRF, але не в топ-5 жодного з методів: ['EffNet: An Efficient Structure for Convolutional Neural Networks (cs.CV, 2018)']
+
+--- RRF k=1 (для порівняння) ---
+1. [0.5000] Video Representation Learning with Joint-Embedding Predictive Architectures (cs.CV, 2024)  ← BM25 #1, vec #—
+2. [0.5000] A Selective Overview of Deep Learning (stat.ML, 2019)  ← BM25 #—, vec #1
+3. [0.3333] Convolutional Residual Memory Networks (cs.CV, 2016)  ← BM25 #2, vec #—
+4. [0.3333] How Can Deep Neural Networks Fail Even With Global Optima? (cs.LG, 2024)  ← BM25 #—, vec #2
+5. [0.3111] XNOR-Net: ImageNet Classification Using Binary Convolutional Neural Network (cs.CV, 2016)  ← BM25 #4, vec #8
+Топ-5 при k=60 і k=1 однаковий: False
+
+
+[перефразування] "making computers understand human emotions from text"
+
+--- BM25 ---
+1. [ 20.56] Understanding Emotional Hijacking in Metaverse (cs.HC, 2024)
+2. [ 17.04] Emoji Prediction: Extensions and Benchmarking (cs.CL, 2020)
+3. [ 15.07] Emotionally Colorful Reflexive Games (cs.MA, 2010)
+4. [ 15.04] Ein Typenrad auf der \"Uberholspur: Die Kult-Schreibmaschine "Erika" trifft (cs.HC, 2025)
+5. [ 12.95] Affective Image Editing: Shaping Emotional Factors via Text Descriptions (cs.CV, 2025)
+
+--- Векторний (Pinecone) ---
+1. [0.9441] Recent Advances in Multimodal Affective Computing: An NLP Perspective (cs.CL, 2024)
+2. [0.9366] Rationale-Guided Learning for Multimodal Emotion Recognition (cs.AI, 2026)
+3. [0.9362] Enhancing Cognitive Models of Emotions with Representation Learning (cs.CL, 2021)
+4. [0.9357] Can Generative Agents Predict Emotion? (cs.AI, 2024)
+5. [0.9349] Emotion Detection From Social Media Posts (cs.LG, 2023)
+
+--- Гібридний RRF (k=60) ---
+1. [0.03037] Enhancing Cognitive Models of Emotions with Representation Learning (cs.CL, 2021)  ← BM25 #9, vec #3
+2. [0.01639] Understanding Emotional Hijacking in Metaverse (cs.HC, 2024)  ← BM25 #1, vec #—
+3. [0.01639] Recent Advances in Multimodal Affective Computing: An NLP Perspective (cs.CL, 2024)  ← BM25 #—, vec #1
+4. [0.01613] Emoji Prediction: Extensions and Benchmarking (cs.CL, 2020)  ← BM25 #2, vec #—
+5. [0.01613] Rationale-Guided Learning for Multimodal Emotion Recognition (cs.AI, 2026)  ← BM25 #—, vec #2
+
+У топ-5 RRF, але не в топ-5 жодного з методів: немає
+
+--- RRF k=1 (для порівняння) ---
+1. [0.5000] Understanding Emotional Hijacking in Metaverse (cs.HC, 2024)  ← BM25 #1, vec #—
+2. [0.5000] Recent Advances in Multimodal Affective Computing: An NLP Perspective (cs.CL, 2024)  ← BM25 #—, vec #1
+3. [0.3500] Enhancing Cognitive Models of Emotions with Representation Learning (cs.CL, 2021)  ← BM25 #9, vec #3
+4. [0.3333] Emoji Prediction: Extensions and Benchmarking (cs.CL, 2020)  ← BM25 #2, vec #—
+5. [0.3333] Rationale-Guided Learning for Multimodal Emotion Recognition (cs.AI, 2026)  ← BM25 #—, vec #2
+Топ-5 при k=60 і k=1 однаковий: False
+
+
+Зведення: топ-1 кожного методу
+
+[точний термін] "BERT fine-tuning"
+  BM25  : Why Can You Lay Off Heads? Investigating How BERT Heads Transfer (cs.CL, 2021)
+  Vector: Fog of Love: Engineering Virtuous Agent Behavior with Affinity-based Reinfo (cs.AI, 2026)
+  RRF   : Why Can You Lay Off Heads? Investigating How BERT Heads Transfer (cs.CL, 2021)
+
+[ім'я автора] "Yann LeCun convolutional networks"
+  BM25  : Video Representation Learning with Joint-Embedding Predictive Architectures (cs.CV, 2024)
+  Vector: A Selective Overview of Deep Learning (stat.ML, 2019)
+  RRF   : XNOR-Net: ImageNet Classification Using Binary Convolutional Neural Network (cs.CV, 2016)
+
+[перефразування] "making computers understand human emotions from text"
+  BM25  : Understanding Emotional Hijacking in Metaverse (cs.HC, 2024)
+  Vector: Recent Advances in Multimodal Affective Computing: An NLP Perspective (cs.CL, 2024)
+  RRF   : Enhancing Cognitive Models of Emotions with Representation Learning (cs.CL, 2021)

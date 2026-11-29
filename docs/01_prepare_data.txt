@@ -1,0 +1,47 @@
+
+Переглянуто статей: CS 864,861, інші 2,358,528
+Завантажено статей: 10000
+
+Розподіл за категоріями (топ-10):
+category
+cs.CV       1276
+cs.LG       1223
+cs.CL        768
+cs.RO        417
+cs.AI        416
+cs.IT        296
+cs.CR        279
+stat.ML      197
+quant-ph     193
+cs.SE        181
+Name: count, dtype: int64
+
+Розподіл за роками (останні 10):
+year
+2017     349
+2018     398
+2019     485
+2020     581
+2021     684
+2022     677
+2023     851
+2024    1061
+2025    1236
+2026    1377
+Name: count, dtype: int64
+
+Довжина анотації, слів:
+count    10000.0
+mean       160.5
+std         56.9
+min          7.0
+25%        121.0
+50%        161.0
+75%        199.0
+max        367.0
+Name: abstract, dtype: float64
+
+Приклад запису:
+{'id': '0704.0863', 'title': 'A binary model for the UV-upturn of elliptical galaxies (MNRAS version)', 'abstract': 'The discovery of a flux excess in the far-ultraviolet (UV) spectrum of elliptical galaxies was a major surprise in 1969. While it is now clear that this UV excess is caused by an old population of hot helium-burning stars without large hydrogen-rich envelopes, rather than young stars, their origin has remained a mystery. Here we show that these stars most likely lost their envelopes because of binary interactions, similar to the hot subdwarf population in our own Galaxy. We have developed an evolutionary population synthesis model for the far-UV excess of elliptical galaxies based on the binary model developed by Han et al (2002, 2003) for the formation of hot subdwarfs in our Galaxy. Despite its simplicity, it successfully reproduces most of the properties of elliptical galaxies with a UV excess: the range of observed UV excesses, both in $(1550-V)$ and $(2000-V)$, and their evolution with redshift. We also present colour-colour diagrams for use as diagnostic tools in the study of elliptical galaxies. The model has major implications for understanding the evolution of the UV excess and of elliptical galaxies in general. In particular, it implies that the UV excess is not a sign of age, as had been postulated previously, and predicts that it should not be strongly dependent on the metallicity of the population, but exists universally from dwarf ellipticals to giant ellipticals.', 'authors': 'Han Z., Podsiadlowski Ph., Lynas-Gray A. E.', 'year': 2007, 'category': 'astro-ph'}
+
+Збережено в data/arxiv_subset.parquet
